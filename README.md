@@ -1,167 +1,143 @@
-## Hi there 👋
-
-<!-- ================= HEADER ================= -->
+<!-- ========== HEADER ========== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:9333EA&height=200&section=header&text=Hi%20There!%20I'm%20Alissa&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Aspiring+Software+Developer;Technology+%26+Cybersecurity+Enthusiast;Always+Learning%2C+Always+Growing!" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:171717,100:3D3100&height=220&section=header&text=ALISSA&fontSize=65&fontColor=FFD700&fontAlignY=42&desc=COMPUTER%20SCIENCE%20STUDENT&descSize=17&descColor=FFFFFF&descAlignY=65"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Student-Computer%20Science-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Passion-Technology-9333EA?style=for-the-badge"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Learning+%7C+Creating+%7C+Innovating;Exploring+the+World+of+Technology;Future+Software+Developer"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-LEARNING-FFD700?style=for-the-badge&labelColor=171717"/>
+<img src="https://img.shields.io/badge/FOCUS-COMPUTER%20SCIENCE-FFD700?style=for-the-badge&labelColor=171717"/>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## ✦ ABOUT ME
 
-Hello! I'm **Alissa**, a Computer Science student at **Kolej Matrikulasi Kelantan**.
+Hi! I'm **Alissa**, a Computer Science student at **Kolej Matrikulasi Kelantan**.
 
-I'm passionate about technology, programming, and exploring innovative solutions that can make everyday life better.
+I'm passionate about technology and enjoy discovering how programming can turn creative ideas into useful solutions.
 
-I enjoy learning new programming languages, developing technical skills, and challenging myself to grow in the technology field.
+I believe every small step in learning brings me closer to becoming a better developer.
 
-- 🎓 Currently studying Computer Science.
-- 💻 Learning Python and Java programming.
-- 🔐 Interested in cybersecurity and software development.
-- 🌱 Always exploring new technologies and ideas.
-- 🎯 Working towards becoming a skilled technology professional.
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-</p>
-
-### Productivity & Database Tools
-
-<p>
-<img src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Access-A4373A?style=for-the-badge&logo=microsoftaccess&logoColor=white"/>
-</p>
+| | |
+|:---|:---|
+| 🎓 Education | Computer Science |
+| 💻 Currently learning | Python & Java |
+| 🔐 Interests | Cybersecurity & Software Development |
+| 🌱 Mindset | Continuous Learning |
+| 🎯 Goal | Become a skilled technology professional |
 
 ---
 
-## 🚀 Featured Projects
+## ✦ TECH STACK & SKILLS
 
-### 💧 FlowTech – Smart Hydration Bottle
+**Programming Languages**
 
-A portable smart water bottle concept designed to encourage healthier hydration habits through technology.
+<p>
+<img src="https://skillicons.dev/icons?i=python,java&theme=dark"/>
+</p>
 
-**Key Features:**
+**Tools & Productivity**
+
+<p>
+<img src="https://img.shields.io/badge/Microsoft_Word-FFD700?style=flat-square&logo=microsoftword&logoColor=171717"/>
+<img src="https://img.shields.io/badge/Microsoft_Excel-FFD700?style=flat-square&logo=microsoftexcel&logoColor=171717"/>
+<img src="https://img.shields.io/badge/Microsoft_Access-FFD700?style=flat-square&logo=microsoftaccess&logoColor=171717"/>
+</p>
+
+---
+
+## ✦ FEATURED PROJECT
+
+<div align="center">
+
+### 💧 FLOWTECH
+**Smart Hydration Bottle**
+
+<img src="https://img.shields.io/badge/PROJECT-SMART%20TECHNOLOGY-FFD700?style=for-the-badge&labelColor=171717"/>
+
+</div>
+
+A portable smart water bottle concept designed to make daily hydration more convenient and enjoyable.
+
+**Key Features**
 - Electric heating and cooling functionality.
 - Water intake reminders.
-- Portable and lightweight design.
-- Designed with students and everyday users in mind.
+- Lightweight and portable design.
+- Designed for students and everyday users.
 
-**Project Focus:** Smart Technology | Innovation | Product Development
+**Project Focus:** Innovation • Smart Technology • Product Development
 
 ---
 
-## 📊 GitHub Statistics
+## ✦ GITHUB ANALYTICS
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark&title_color=FFD700&icon_color=FFD700&text_color=FFFFFF&bg_color=171717&hide_border=true"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&border_radius=12"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=dark&title_color=FFD700&text_color=FFFFFF&bg_color=171717&hide_border=true"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&border_radius=12" width="65%"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark&ring=FFD700&fire=FFD700&currStreakLabel=FFD700&sideLabels=FFD700&hide_border=true&background=171717"/>
 
 </div>
 
 ---
 
-## 🏆 Achievements & Learning Journey
+## ✦ LEARNING JOURNEY
 
-- 📚 Building a foundation in Computer Science.
-- 💻 Practising programming and logical problem-solving.
-- 🌱 Continuously developing technical knowledge.
-- 🚀 Exploring innovative ideas through project development.
-
-*More achievements and certifications will be added as I progress.*
-
----
-
-## 🔍 Research Interests
-
-I'm interested in exploring:
-
-- Cybersecurity and information protection.
-- Software development and programming.
-- Artificial Intelligence and emerging technologies.
-- Database systems and data management.
-- Innovative technology solutions.
+- 📚 Building a strong foundation in Computer Science.
+- 💻 Practising programming and logical thinking.
+- 🧩 Improving problem-solving abilities.
+- 🚀 Exploring real-world technology projects.
+- 🌱 Developing new technical skills.
 
 ---
 
-## 🎯 My Goals
+## ✦ RESEARCH INTERESTS
 
-- Strengthen my programming knowledge.
-- Improve my problem-solving abilities.
-- Develop more practical technology projects.
-- Gain experience in software development.
-- Explore the field of cybersecurity.
+| Area | Interest |
+|:---|:---|
+| 🔐 Cybersecurity | Digital security and data protection |
+| 💻 Software Development | Building useful applications |
+| 🤖 Artificial Intelligence | Exploring emerging technologies |
+| 🗄️ Database Systems | Data organisation and management |
 
 ---
 
-## 💬 My Favourite Quote
+## ✦ MY PHILOSOPHY
 
 <div align="center">
 
-### "Every expert was once a beginner."
+### "Dream big. Start small. Keep going."
 
-*Keep learning, keep growing, and never stop exploring.*
+*Learning today, building tomorrow.*
+
+<br/>
+
+<img src="https://img.shields.io/badge/KEEP-LEARNING-FFD700?style=for-the-badge&labelColor=171717"/>
+<img src="https://img.shields.io/badge/KEEP-GROWING-FFD700?style=for-the-badge&labelColor=171717"/>
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:9333EA&height=3&section=footer" width="100%"/>
+### THANK YOU FOR VISITING! 💛
 
-**Thank you for visiting my GitHub profile! 💜**
+Feel free to explore my repositories and follow my journey.
 
-Feel free to explore my repositories and follow my learning journey.
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=FFD700&style=flat-square"/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=8B5CF6&style=flat" alt="Profile Views"/>
-
-</div>
-
-<!-- ================= FOOTER ================= -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:9333EA&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3D3100,100:171717&height=120&section=footer"/>
 
 </div>
-
-<!--
-**nuralissanajwa-ops/nuralissanajwa-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
