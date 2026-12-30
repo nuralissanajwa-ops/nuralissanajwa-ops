@@ -19,7 +19,7 @@
 
 ## ✦ ABOUT ME
 
-Hi! I'm **Alissa**, a Computer Science student at **Univerity Teknologi Malaysia**.
+Hi! I'm **Alissa**, a Computer Science student at **Universiti Teknologi Malaysia**.
 
 I'm passionate about technology and enjoy discovering how programming can turn creative ideas into useful solutions.
 
@@ -28,7 +28,7 @@ I believe every small step in learning brings me closer to becoming a better dev
 | | |
 |:---|:---|
 | 🎓 Education | Computer Science |
-| 💻 Currently learning | Python & Java | C++ |
+| 💻 Currently learning | Python, Java & C++ |
 | 🔐 Interests | Cybersecurity & Software Development |
 | 🌱 Mindset | Continuous Learning |
 | 🎯 Goal | Become a skilled technology professional |
@@ -40,7 +40,7 @@ I believe every small step in learning brings me closer to becoming a better dev
 **Programming Languages**
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java&theme=dark"/>
+<img src="https://skillicons.dev"/>
 </p>
 
 **Tools & Productivity**
@@ -80,13 +80,13 @@ A portable smart water bottle concept designed to make daily hydration more conv
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark&title_color=FFD700&icon_color=FFD700&text_color=FFFFFF&bg_color=171717&hide_border=true"/>
+<img width="48%" src="https://vercel.app"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=dark&title_color=FFD700&text_color=FFFFFF&bg_color=171717&hide_border=true"/>
+<img width="48%" src="https://vercel.app"/>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark&ring=FFD700&fire=FFD700&currStreakLabel=FFD700&sideLabels=FFD700&hide_border=true&background=171717"/>
+<img width="70%" src="https://demolab.com"/>
 
 </div>
 
