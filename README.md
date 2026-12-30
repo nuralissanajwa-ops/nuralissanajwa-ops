@@ -19,7 +19,7 @@
 
 ## ✦ ABOUT ME
 
-Hi! I'm **Alissa**, a Computer Science student at **Kolej Matrikulasi Kelantan**.
+Hi! I'm **Alissa**, a Computer Science student at **Univerity Teknologi Malaysia**.
 
 I'm passionate about technology and enjoy discovering how programming can turn creative ideas into useful solutions.
 
@@ -28,7 +28,7 @@ I believe every small step in learning brings me closer to becoming a better dev
 | | |
 |:---|:---|
 | 🎓 Education | Computer Science |
-| 💻 Currently learning | Python & Java |
+| 💻 Currently learning | Python & Java | C++ |
 | 🔐 Interests | Cybersecurity & Software Development |
 | 🌱 Mindset | Continuous Learning |
 | 🎯 Goal | Become a skilled technology professional |
@@ -136,7 +136,7 @@ A portable smart water bottle concept designed to make daily hydration more conv
 
 Feel free to explore my repositories and follow my journey.
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=FFD700&style=flat-square"/>
+<img src="https://komarev.com"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3D3100,100:171717&height=120&section=footer"/>
 
